@@ -35,7 +35,7 @@ while True:
     if choice == 3:
         print("-- student ID search --")
         search_id = int(input("Enter student number to search: "))
-        found = False  # ← this line is essential
+        found = False  
 
         for s in students:
             if s['stud_id'] == search_id:
